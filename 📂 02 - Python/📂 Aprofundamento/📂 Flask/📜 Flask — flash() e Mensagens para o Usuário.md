@@ -1,5 +1,3 @@
-# Flask — flash() e Mensagens para o Usuário
-
 > [!info] Onde esta nota se encaixa Esta nota aprofunda o que ficou rápido em [[📜 Flask — Do Básico ao Avançado]]: o `redirect()` (seção 3.9), o `url_for()` (seção 3.10), o redirecionamento após POST (seção 4.10) e o uso de `flash()` no projeto final (seção 10 da parte do projeto, "Cadastro, login e logout"). Antes de ler, é bom já saber o que é uma rota, uma view function e um template Jinja.
 
 > [!tip] Como foi testado Todos os exemplos e resultados desta nota foram executados com **Flask 3.1.3** (Jinja2 3.1.6, Werkzeug 3.1.7). Quando eu **não** testei algo, aviso no texto.

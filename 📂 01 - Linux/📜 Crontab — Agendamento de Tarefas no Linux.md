@@ -439,7 +439,7 @@ Evite depender de caminhos relativos.
 Em vez de:
 
 ```cron
-* * * * * python3 script.py
+* * * * * pyth'on3 script.py
 ```
 
 Prefira:
